@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582980863432",
+    "project_id": "sales-management-54a45",
+    "storage_bucket": "sales-management-54a45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582980863432:android:277adbdb1311272f336cfd",
+        "android_client_info": {
+          "package_name": "com.example.agent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuONiuzRSTTSgvb-RBR1wMjWbp0icKZAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
